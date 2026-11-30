@@ -1,5 +1,7 @@
 # Shopee MCP server and TikTok Shop MCP server for Claude and ChatGPT (SanasiniAI AI Connector)
 
+[![SanasiniAI AI Connector MCP connector](https://glama.ai/mcp/connectors/com.sanasiniai/sanasini-ai-ai-connector-shopee-and-tik-tok-shop/badges/score.svg)](https://glama.ai/mcp/connectors/com.sanasiniai/sanasini-ai-ai-connector-shopee-and-tik-tok-shop)
+
 SanasiniAI is a remote MCP server that connects Claude or ChatGPT to your **Shopee** and **TikTok Shop**
 stores. Your AI reads live orders, products, stock, prices, ads, affiliates and profit, and it can change
 things only after you approve. Built in Indonesia by a team that runs 14 of its own Shopee and TikTok Shop
