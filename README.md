@@ -19,8 +19,8 @@ stores on the same software.
 2. Add the connector to your AI:
    - **Claude** (claude.ai): Settings, then Connectors, then Add custom connector. Paste
      `https://sanasiniai.com/api/ai-mcp`, keep the defaults, click Add, and approve on the SanasiniAI page.
-   - **ChatGPT** (paid plan): Settings, then Connectors, add a custom connector with the same address, and
-     approve.
+   - **ChatGPT** (paid plan): open Plugins, select the plus button, then Add custom MCP server. Give it a name,
+     paste the same address as the server URL, and approve on the SanasiniAI page.
 3. Ask about your shop in plain language.
 
 ## What you can ask
