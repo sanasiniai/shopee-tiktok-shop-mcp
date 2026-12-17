@@ -61,6 +61,7 @@ Every new store starts with a 7-day free trial, no card required, and each store
 
 - [Shopee MCP server: connect Claude or ChatGPT to your Shopee shop](https://sanasiniai.com/blog/posts/shopee-mcp-server/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme)
 - [TikTok Shop MCP server: connect Claude or ChatGPT to your TikTok Shop](https://sanasiniai.com/blog/posts/tiktok-shop-mcp-server/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme)
+- [Official TikTok Shop MCP vs SanasiniAI: which one do sellers need?](https://sanasiniai.com/blog/posts/official-tiktok-shop-mcp-vs-sanasiniai/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme)
 - [Shopee Ads MCP: manage Shopee ads with Claude or ChatGPT](https://sanasiniai.com/blog/posts/shopee-ads-mcp/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme)
 - [How to connect Claude to Shopee (Shopee MCP for Claude)](https://sanasiniai.com/blog/posts/connect-claude-to-shopee/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme)
 - [How to connect ChatGPT to your Shopee store](https://sanasiniai.com/blog/posts/connect-chatgpt-to-shopee-store/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme)
@@ -75,6 +76,7 @@ Every new store starts with a 7-day free trial, no card required, and each store
   [Cara menghubungkan ChatGPT ke TikTok Shop](https://sanasiniai.com/blog/posts/cara-menghubungkan-chatgpt-ke-tiktok-shop/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [Shopee MCP server untuk seller](https://sanasiniai.com/blog/posts/shopee-mcp-server-untuk-seller/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [TikTok Shop MCP server untuk seller](https://sanasiniai.com/blog/posts/tiktok-shop-mcp-server-untuk-seller/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
+  [MCP resmi TikTok Shop vs SanasiniAI](https://sanasiniai.com/blog/posts/mcp-resmi-tiktok-shop-vs-sanasiniai/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [MCP iklan Shopee](https://sanasiniai.com/blog/posts/mcp-iklan-shopee/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [Cara menghitung profit jualan di Shopee](https://sanasiniai.com/blog/posts/cara-menghitung-profit-jualan-shopee/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [Biaya Gratis Ongkir XTRA Shopee 1 Desember 2026](https://sanasiniai.com/blog/posts/biaya-gratis-ongkir-xtra-shopee-desember-2026/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
@@ -84,6 +86,7 @@ Every new store starts with a 7-day free trial, no card required, and each store
   [如何把 Claude 连接到 Shopee](https://sanasiniai.com/blog/posts/connect-claude-to-shopee-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [Shopee MCP 服务器](https://sanasiniai.com/blog/posts/shopee-mcp-server-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [TikTok Shop MCP 服务器](https://sanasiniai.com/blog/posts/tiktok-shop-mcp-server-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
+  [TikTok Shop 官方 MCP 与 SanasiniAI 对比](https://sanasiniai.com/blog/posts/official-tiktok-shop-mcp-vs-sanasiniai-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [Shopee 广告 MCP](https://sanasiniai.com/blog/posts/shopee-ads-mcp-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [印尼 Shopee 免运 XTRA 新费率](https://sanasiniai.com/blog/posts/shopee-free-shipping-xtra-fee-december-2026-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
   [如何把 Claude 连接到 TikTok Shop](https://sanasiniai.com/blog/posts/connect-claude-to-tiktok-shop-zh/?utm_source=github&utm_medium=referral&utm_campaign=geo_readme),
